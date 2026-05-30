@@ -1,0 +1,13 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments (if you use one later)
+venv/
+env/
+
+# Ignore temporary audio files created by the assistant
+*.mp3
+
+# Ignore the notes file so your personal notes aren't public
+my_notes.txt
